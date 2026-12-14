@@ -5,10 +5,10 @@
                 ┌─────────────────────────┐
                 │ AWS Monitoring Instance │
                 │-------------------------│
-                │ Prometheus             │
-                │ Grafana                │
-                │ Pushgateway           │
-                └──────────┬────────────┘
+                │ Prometheus              │
+                │ Grafana                 │
+                │ Pushgateway             │
+                └──────────┬──────────────┘
                            │
                 ┌──────────┴──────────┐
                 │                     │
